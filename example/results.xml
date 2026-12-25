@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+  <testsuite name="nightly" tests="4" failures="1" errors="1" skipped="1">
+    <testcase classname="test_display" name="test_brightness" time="1.2"/>
+    <testcase classname="test_display" name="test_colours" time="0.9">
+      <failure message="assert 231 &lt; 200">measured 231, limit is 200</failure>
+    </testcase>
+    <testcase classname="test_network" name="test_ping" time="5.0">
+      <error message="TimeoutError: device 10.0.0.7 did not answer"/>
+    </testcase>
+    <testcase classname="test_network" name="test_speed" time="0">
+      <skipped message="needs test_ping"/>
+    </testcase>
+  </testsuite>
+</testsuites>
